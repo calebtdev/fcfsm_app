@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Four Card Feature Section</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Attribution Styling -->
+    <style>
+      .attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+  </head>
+  <body class="bg-gray-50">
+    <section class="max-w-[1400px] mx-auto my-8 px-3">
+      <!-- Header Text -->
+      <div class="max-w-[450px] mx-auto flex flex-col gap-2 text-center">
+        <h1 class="text-3xl text-gray-600">Reliable, efficient delivery</h1>
+        <h1 class="text-3xl font-bold">Powered by Technology</h1>
+        <p class="text-gray-600">
+          Our Artificial Intelligence powered tools use millions of project data
+          points to ensure that your project is successful.
+        </p>
+      </div>
+
+      <!-- Card Section -->
+      <div
+        class="pt-10 flex flex-col lg:flex-row items-center justify-center gap-8 pb-8"
+      >
+        <!-- Supervisor Card -->
+        <div
+          class="shadow-xl p-12 flex flex-col gap-8 border-t-2 border-green-500 rounded-md max-w-[350px] bg-white"
+        >
+          <div>
+            <h1 class="font-bold text-lg">Supervisor</h1>
+            <p class="text-gray-600">
+              Monitors activity to identify project roadblocks
+            </p>
+          </div>
+          <div class="flex flex-col items-end">
+            <img src="./images/icon-supervisor.svg" alt="Supervisor icon" />
+          </div>
+        </div>
+
+        <!-- Team Builder and Karma Stack -->
+        <div class="flex flex-col gap-8">
+          <!-- Team Builder Card -->
+          <div
+            class="shadow-xl p-12 flex flex-col gap-8 border-t-2 border-red-500 rounded-md max-w-[350px] bg-white"
+          >
+            <div>
+              <h1 class="font-bold text-lg">Team Builder</h1>
+              <p class="text-gray-600">
+                Scans our talent network to create the optimal team for your
+                project
+              </p>
+            </div>
+            <div class="flex flex-col items-end">
+              <img
+                src="./images/icon-team-builder.svg"
+                alt="Team Builder icon"
+              />
+            </div>
+          </div>
+
+          <!-- Karma Card -->
+          <div
+            class="shadow-xl p-12 flex flex-col gap-8 border-t-2 border-yellow-500 rounded-md max-w-[350px] bg-white"
+          >
+            <div>
+              <h1 class="font-bold text-lg">Karma</h1>
+              <p class="text-gray-600">
+                Regularly evaluates our talent to ensure quality output
+              </p>
+            </div>
+            <div class="flex flex-col items-end">
+              <img src="./images/icon-karma.svg" alt="Karma icon" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Calculator Card -->
+        <div
+          class="shadow-xl p-12 flex flex-col gap-8 border-t-2 border-blue-500 rounded-md max-w-[350px] bg-white"
+        >
+          <div>
+            <h1 class="font-bold text-lg">Calculator</h1>
+            <p class="text-gray-600">
+              Uses data from past projects to provide better delivery estimates
+            </p>
+          </div>
+          <div class="flex flex-col items-end">
+            <img src="./images/icon-calculator.svg" alt="Calculator icon" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <footer>
+        <p class="attribution">
+          Challenge by
+          <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">
+            Frontend Mentor </a
+          >. Coded by <a href="#">Caleb Adebayo</a>.
+        </p>
+      </footer>
+    </section>
+  </body>
+</html>
